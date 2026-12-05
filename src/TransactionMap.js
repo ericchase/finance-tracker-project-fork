@@ -1,5 +1,5 @@
 class TransactionMap {
-  idMap = new Map(); 
+  idMap = new Map();
 
   addTransaction(value, type, categorie) {
     const id = GetUniqueId();
@@ -12,9 +12,9 @@ class TransactionMap {
   GetCurrentBalance() {
     let currentBalance = 0;
     for (const [_id, item] of this.idMap) {
-      if (item.type === "income") {
+      if (item.type === 'income') {
         currentBalance += item.value;
-      } else if (item.type === "expense") {
+      } else if (item.type === 'expense') {
         currentBalance -= item.value;
       }
     }
@@ -24,7 +24,7 @@ class TransactionMap {
   GetIncomeValue() {
     let incomeValue = 0;
     for (const [_id, item] of this.idMap) {
-      if (item.type === "income") {
+      if (item.type === 'income') {
         incomeValue += item.value;
       }
     }
@@ -34,7 +34,7 @@ class TransactionMap {
   GetExpenseValue() {
     let expenseValue = 0;
     for (const [_id, item] of this.idMap) {
-      if (item.type === "expense") {
+      if (item.type === 'expense') {
         expenseValue += item.value;
       }
     }

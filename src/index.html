@@ -1,166 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
-  <link rel="stylesheet" href="style.css">
-  <script src="https://cdn.jsdelivr.net/npm/eruda"></script>
-  <script>
-    eruda.init();
-  </script>
-  <script src="./utility.js" defer></script>
-  <script src="./TransactionItem.js" defer></script>
-  <script src="./TransactionMap.js" defer></script>
-  <script src="./script.js" defer></script>
-  <title>Personal-Finance-Tracker</title>
-</head>
-<body>
-  <main>
-    <div id="head-section">
-      <!--logo img here-->
-      <h1>FinTrack</h1>
-      <p>Take control of your money!</p>
-    </div>
-    <div id="main-section">
-      <div class="box" id="balance-box">
-        <p>Current balance</p>
-        <h2 id="balance">$0,00</h2>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/eruda"></script>
+    <script>
+      eruda.init();
+    </script>
+    <script src="./utility.js" defer></script>
+    <script src="./TransactionItem.js" defer></script>
+    <script src="./TransactionMap.js" defer></script>
+    <script src="./script.js" defer></script>
+    <title>Personal-Finance-Tracker</title>
+  </head>
+  <body>
+    <main>
+      <div id="head-section">
+        <!--logo img here-->
+        <h1>FinTrack</h1>
+        <p>Take control of your money!</p>
       </div>
-    
-      <div class="box" id="income-box">
-        <p>Incomes</p>
-        <h2 id="income">$0,00</h2>
-      </div>
-    
-      <div class="box" id="expenses-box">
-        <p>Expenses</p>
-        <h2 id="expense">$0,00</h2>
-      </div>
-      <div class="box" id="add-transaction">
-        <h2><button id="add-btn">+</button>  Add new transaction</h2>
-        
-        <p>Add a income or expense</p>
-      </div>
-    </div>
-    
-    <div id="transaction-section">
-      <div class="transaction-header">
-        <button id="cancel-btn">Cancel</button>
-        <h3>Add Transaction</h3>
-      </div>
-      
-      <div class="transaction-type">
-        <button id="expense-btn" value="expense">Expense</button>
-        <button id="income-btn" value="income">Income</button>
-      </div>
-      
-      <div class="transaction-categorie">
-        <div id="income-categorie">
-          <div class="category">
-            <button class="category-icon incomeBtn" value="salary"><span class="material-symbols-outlined">currency_exchange</span></button>
-            <p>Salary</p>
-          </div>
-          
-          <div class="category">
-            <button class="category-icon incomeBtn" value="investments"><span class="material-symbols-outlined">savings</span></button>
-            <p>Investments</p>
-          </div>
-          
-          <div class="category">
-            <button class="category-icon incomeBtn" value="others"><span class="material-symbols-outlined">database</span></button>
-            <p>Others</p>
-          </div>
+      <div id="main-section">
+        <div class="box" id="balance-box">
+          <p>Current balance</p>
+          <h2 id="balance">$0,00</h2>
         </div>
-        
-        <div id="expense-categorie">
-          <div class="category">
-            <button class="category-icon expenseBtn" value="social"><span class="material-symbols-outlined">people</span></button>
-            <p>Social</p>
-          </div>
-          
-          <div class="category">
-            <button class="category-icon expenseBtn" value="shopping"><span class="material-symbols-outlined">shopping_cart</span></button>
-            <p>Shopping</p>
-          </div>
-          
-          <div class="category">
-            <button class="category-icon expenseBtn" value="food"><span class="material-symbols-outlined">restaurant</span></button>
-            <p>Food</p>
-          </div>
-          
-          <div class="category">
-            <button class="category-icon expenseBtn" value="sports"><span class="material-symbols-outlined">directions_run</span></button>
-            <p>Sports</p>
-          </div>
-          
-          <div class="category">
-            <button class="category-icon expenseBtn" value="gifts"><span class="material-symbols-outlined">featured_seasonal_and_gifts</span></button>
-            <p>Gifts</p>
-          </div>
-          
-          <div class="category">
-            <button class="category-icon expenseBtn" value="education"><span class="material-symbols-outlined">school</span></button>
-            <p>Education</p>
-          </div>
-          
-          <div class="category">
-            <button class="category-icon expenseBtn" value="transport"><span class="material-symbols-outlined">directions_bus</span></button>
-            <p>Transport</p>
-          </div>
-          
-          <div class="category">
-            <button class="category-icon expenseBtn" value="beauty"><span class="material-symbols-outlined">content_cut</span></button>
-            <p>Beauty</p>
+
+        <div class="box" id="income-box">
+          <p>Incomes</p>
+          <h2 id="income">$0,00</h2>
+        </div>
+
+        <div class="box" id="expenses-box">
+          <p>Expenses</p>
+          <h2 id="expense">$0,00</h2>
+        </div>
+        <div class="box" id="add-transaction">
+          <h2>
+            <button id="add-btn">+</button>
+            Add new transaction
+          </h2>
+
+          <p>Add a income or expense</p>
+        </div>
+      </div>
+
+      <div id="transaction-section">
+        <div class="transaction-header">
+          <button id="cancel-btn">Cancel</button>
+          <h3>Add Transaction</h3>
+        </div>
+
+        <div class="transaction-type">
+          <button id="expense-btn" value="expense">Expense</button>
+          <button id="income-btn" value="income">Income</button>
+        </div>
+
+        <div class="transaction-categorie">
+          <div id="income-categorie">
+            <div class="category">
+              <button class="category-icon incomeBtn" value="salary"><span class="material-symbols-outlined">currency_exchange</span></button>
+              <p>Salary</p>
+            </div>
+
+            <div class="category">
+              <button class="category-icon incomeBtn" value="investments"><span class="material-symbols-outlined">savings</span></button>
+              <p>Investments</p>
+            </div>
+
+            <div class="category">
+              <button class="category-icon incomeBtn" value="others"><span class="material-symbols-outlined">database</span></button>
+              <p>Others</p>
+            </div>
           </div>
 
-          <div class="category">
-            <button class="category-icon expenseBtn" value="others"><span class="material-symbols-outlined">database</span></button>
-            <p>Others</p>
-          </div>         
+          <div id="expense-categorie">
+            <div class="category">
+              <button class="category-icon expenseBtn" value="social"><span class="material-symbols-outlined">people</span></button>
+              <p>Social</p>
+            </div>
+
+            <div class="category">
+              <button class="category-icon expenseBtn" value="shopping"><span class="material-symbols-outlined">shopping_cart</span></button>
+              <p>Shopping</p>
+            </div>
+
+            <div class="category">
+              <button class="category-icon expenseBtn" value="food"><span class="material-symbols-outlined">restaurant</span></button>
+              <p>Food</p>
+            </div>
+
+            <div class="category">
+              <button class="category-icon expenseBtn" value="sports"><span class="material-symbols-outlined">directions_run</span></button>
+              <p>Sports</p>
+            </div>
+
+            <div class="category">
+              <button class="category-icon expenseBtn" value="gifts"><span class="material-symbols-outlined">featured_seasonal_and_gifts</span></button>
+              <p>Gifts</p>
+            </div>
+
+            <div class="category">
+              <button class="category-icon expenseBtn" value="education"><span class="material-symbols-outlined">school</span></button>
+              <p>Education</p>
+            </div>
+
+            <div class="category">
+              <button class="category-icon expenseBtn" value="transport"><span class="material-symbols-outlined">directions_bus</span></button>
+              <p>Transport</p>
+            </div>
+
+            <div class="category">
+              <button class="category-icon expenseBtn" value="beauty"><span class="material-symbols-outlined">content_cut</span></button>
+              <p>Beauty</p>
+            </div>
+
+            <div class="category">
+              <button class="category-icon expenseBtn" value="others"><span class="material-symbols-outlined">database</span></button>
+              <p>Others</p>
+            </div>
+          </div>
         </div>
-      </div>
-      
-      <div id="input-card" class="hidden">
+
+        <div id="input-card" class="hidden">
           <h4 id="transaction-value">0</h4>
-      
-        <div id="numpad">
-      
-          <button value="7">7</button>
-          <button value="8">8</button>
-          <button value="9">9</button>
-          <button data-action="date">date</button>
-      
-          <button value="4">4</button>
-          <button value="5">5</button>
-          <button value="6">6</button>
-          <button data-action="add">+</button>
-      
-          <button value="1">1</button>
-          <button value="2">2</button>
-          <button value="3">3</button>
-          <button data-action="subtract">−</button>
-      
-          <button value=".">,</button>
-          <button value="0">0</button>
-      
-          <button id="removeBtn"><span class="material-symbols-outlined">backspace</span></button>
-      
-          <button id="confirmBtn"><span class="material-symbols-outlined" style="pointer-events: none;">check</span></button>
-      
+
+          <div id="numpad">
+            <button value="7">7</button>
+            <button value="8">8</button>
+            <button value="9">9</button>
+            <button data-action="date">date</button>
+
+            <button value="4">4</button>
+            <button value="5">5</button>
+            <button value="6">6</button>
+            <button data-action="add">+</button>
+
+            <button value="1">1</button>
+            <button value="2">2</button>
+            <button value="3">3</button>
+            <button data-action="subtract">−</button>
+
+            <button value=".">,</button>
+            <button value="0">0</button>
+
+            <button id="removeBtn"><span class="material-symbols-outlined">backspace</span></button>
+
+            <button id="confirmBtn"><span class="material-symbols-outlined" style="pointer-events: none">check</span></button>
+          </div>
         </div>
       </div>
-    </div>
-    
-    
-    <div id="historic-section">
-      <div>
-        <span>Type</span>
-        <span>Category</span>
-        <span>$</span>
+
+      <div id="historic-section">
+        <div>
+          <span>Type</span>
+          <span>Category</span>
+          <span>$</span>
+        </div>
       </div>
-    </div>
-    
-  </main>
-</body>
+    </main>
+  </body>
 </html>

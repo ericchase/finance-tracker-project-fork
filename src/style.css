@@ -1,6 +1,6 @@
 :root {
-  --color-income: #34D399;
-  --color-expense: #FB7185;
+  --color-income: #34d399;
+  --color-expense: #fb7185;
 }
 
 * {
@@ -154,7 +154,7 @@ main {
 
 .category > button {
   background-color: grey;
-  color: white
+  color: white;
 }
 
 #expense-categorie {
@@ -236,15 +236,15 @@ button.selected {
   vertical-align: middle;
 }
 
-#numpad button[data-action="confirm"] {
+#numpad button[data-action='confirm'] {
   background-color: #414141;
 }
 
-#numpad button[data-action="confirm"]:hover {
+#numpad button[data-action='confirm']:hover {
   background-color: #ffdb63;
 }
 
-#numpad button[data-action="delete"] {
+#numpad button[data-action='delete'] {
   color: #ffffff;
 }
 
@@ -261,11 +261,11 @@ button.selected {
   grid-column: 1 / -1;
   grid-template-columns: subgrid;
   padding: 7px;
-  border-radius: 3px
+  border-radius: 3px;
 }
 
 #historic-section > div {
-  background-color:grey;
+  background-color: grey;
 }
 
 #historic-section > div.income {
