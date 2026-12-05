@@ -1,29 +1,33 @@
-const balanceTxt = document.querySelector('#balance');
-const incomeTxt = document.querySelector('#income');
-const expenseTxt = document.querySelector('#expense');
+// ids
 
-const addBtn = document.querySelector('#add-btn');
-const cancelBtn = document.querySelector('#cancel-btn');
+const balanceTxt = core.dom.query_selector_as('#balance', HTMLHeadingElement);
+const incomeTxt = core.dom.query_selector_as('#income', HTMLHeadingElement);
+const expenseTxt = core.dom.query_selector_as('#expense', HTMLHeadingElement);
 
-const headerSection = document.querySelector('#head-section');
-const mainSection = document.querySelector('#main-section');
-const historicSection = document.querySelector('#historic-section');
-const transactionSection = document.querySelector('#transaction-section');
+const addBtn = core.dom.query_selector_as('#add-btn', HTMLButtonElement);
+const cancelBtn = core.dom.query_selector_as('#cancel-btn', HTMLButtonElement);
 
-const incomeBtn = document.querySelector('#income-btn');
-const expenseBtn = document.querySelector('#expense-btn');
+const headerSection = core.dom.query_selector_as('#head-section', HTMLDivElement);
+const mainSection = core.dom.query_selector_as('#main-section', HTMLDivElement);
+const historicSection = core.dom.query_selector_as('#historic-section', HTMLDivElement);
+const transactionSection = core.dom.query_selector_as('#transaction-section', HTMLDivElement);
 
-const incomeCategoriesDiv = document.querySelector('#income-categorie');
-const expenseCategoriesDiv = document.querySelector('#expense-categorie');
+const incomeBtn = core.dom.query_selector_as('#income-btn', HTMLButtonElement);
+const expenseBtn = core.dom.query_selector_as('#expense-btn', HTMLButtonElement);
 
-const incomeBtnCategories = document.querySelectorAll('.incomeBtn');
-const expenseBtnCategories = document.querySelectorAll('.expenseBtn');
+const incomeCategoriesDiv = core.dom.query_selector_as('#income-categorie', HTMLDivElement);
+const expenseCategoriesDiv = core.dom.query_selector_as('#expense-categorie', HTMLDivElement);
 
-const inputCardDiv = document.querySelector('#input-card');
-const transactionValueTxt = document.querySelector('#transaction-value');
-const confirmTransactionBtn = document.querySelector('#confirmBtn');
-const removeNumBtn = document.querySelector('#removeBtn');
-const numpadDiv = document.querySelector('#numpad');
+const inputCardDiv = core.dom.query_selector_as('#input-card', HTMLDivElement);
+const transactionValueTxt = core.dom.query_selector_as('#transaction-value', HTMLHeadingElement);
+const confirmTransactionBtn = core.dom.query_selector_as('#confirmBtn', HTMLButtonElement);
+const removeNumBtn = core.dom.query_selector_as('#removeBtn', HTMLButtonElement);
+const numpadDiv = core.dom.query_selector_as('#numpad', HTMLDivElement);
+
+// classes
+
+const incomeBtnCategories = core.dom.query_selector_all_as('.incomeBtn', HTMLButtonElement);
+const expenseBtnCategories = core.dom.query_selector_all_as('.expenseBtn', HTMLButtonElement);
 
 class TransactionDOM {
   addTransactionNode(id, item) {
