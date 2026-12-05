@@ -1,0 +1,7 @@
+*-lock.json
+*-lock.yaml
+bun.lock
+
+src-lib/**/*.d.ts
+src-lib/**/*.js
+src-lib/**/*.map

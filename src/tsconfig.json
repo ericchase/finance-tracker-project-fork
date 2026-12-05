@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "noEmit": true,
+    "strict": true,
+    "target": "esnext"
+  },
+  "include": ["**/*", "../@types/**/*.d.ts", "../src-lib/**/*.d.ts"]
+}
